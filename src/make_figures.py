@@ -6,13 +6,13 @@ NAVY='#23373B'; OR='#EB811B'; TEAL='#377EB8'; GR='#9AA5A8'
 plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'font.family':'DejaVu Sans'})
 # F1 framework
 fig,ax=plt.subplots(figsize=(8,3.2)); ax.axis('off')
-labels=['Public datasets\n(Table 5.1)','Harmonise and\nclean text','White-collar filter\n+ occupation map','Skill extraction\n(dictionary v0)','Skill shares by\noccupation, period','Change tests,\nevent windows','Diffusion fits\nand backtests']
-status=['done (mirrors)','done','pilot v0','pilot v0','done','pilot','exploratory']
-cols=[OR,OR,'#F5C48A','#F5C48A',OR,'#F5C48A','#F5C48A']
+labels=['Vacancy samples\n(Table 5.1)','Harmonise and\nclean text','White-collar filter\n+ occupation map','Skill extraction\n(27 groups)','Skill shares by\noccupation, period','Change tests,\nevent windows','Diffusion fits\nand backtests']
+status=['done','done','87% hand-checked','324 hand-checked','done','with benchmarks','add-on (scenarios)']
+cols=[OR,OR,OR,OR,OR,OR,'#F5C48A']
 for i,(l,s,c) in enumerate(zip(labels,status,cols)):
-    x=0.02+i*0.14; ax.add_patch(FancyBboxPatch((x,0.35),0.125,0.4,boxstyle='round,pad=0.01',fc=c,ec=NAVY,transform=ax.transAxes)); ax.text(x+0.0625,0.55,l,ha='center',va='center',fontsize=7,transform=ax.transAxes); ax.text(x+0.0625,0.25,s,ha='center',fontsize=7,color=NAVY,transform=ax.transAxes)
+    x=0.02+i*0.14; ax.add_patch(FancyBboxPatch((x,0.35),0.125,0.4,boxstyle='round,pad=0.01',fc=c,ec=NAVY,transform=ax.transAxes)); ax.text(x+0.0625,0.55,l,ha='center',va='center',fontsize=7,transform=ax.transAxes); ax.text(x+0.0625,0.25,s,ha='center',fontsize=5.5,color=NAVY,transform=ax.transAxes)
     if i<6: ax.annotate('',xy=(x+0.139,0.55),xytext=(x+0.126,0.55),arrowprops=dict(arrowstyle='->',color=NAVY),xycoords='axes fraction')
-ax.text(0.02,0.92,'Dark orange: implemented in Phase 2. Light orange: pilot or exploratory, not final.',fontsize=8,transform=ax.transAxes)
+ax.text(0.02,0.92,'Dark orange: done in Phase 2. Light orange: small add-on (O4).',fontsize=8,transform=ax.transAxes)
 plt.savefig('figures/f1_framework.png',dpi=200,bbox_inches='tight'); plt.close()
 # F2 coverage
 fig,ax=plt.subplots(figsize=(8,3.4))
