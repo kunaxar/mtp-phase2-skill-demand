@@ -23,3 +23,9 @@ Descriptive pilot only. No causal claims. See report section "What remains".
 
 ## Kaggle data (added 6 Dec 2026)
 `src/kaggle_2020_covid.py` reads the Kaggle originals (Naukri 2020, Indeed India 2020) from `/downloads/kg/` (kagglehub: `promptcloud/naukri-job-listing-dataset-2020`, `promptcloud/indeed-india-job-dataset`). Data files are not in the repo. Outputs: `results/covid_window_*.csv`, `results/skill_path_three_periods.csv`, `results/kaggle2020_profile.csv`.
+
+## Final Phase 2 run (6 Dec 2026)
+- `src/load_all.py` builds the panel; `src/v2_build.py PERIOD` and `src/v2_analysis.py` run the multi-period O1 to O5 analysis (results/v2_*.csv); `src/v2_figures.py` makes figures 10 to 12.
+- Hand validation: results/validation_skill_precision.csv (324 sampled matches) and results/validation_occupation_mapping.csv (140 titles, two rounds).
+- Felten-Raj-Seamans AI exposure data is public (GitHub AIOE-Data/AIOE); not redistributed here.
+- Data files are not in the repository (licences). Cross-crawl comparisons are descriptive.
