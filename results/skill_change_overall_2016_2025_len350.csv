@@ -1,0 +1,24 @@
+skill,cat,share2016,share2025,diff_pp,ci_lo,ci_hi,z,bonf_sig
+cloud (aws/azure/gcp),cloud,1.67,7.24,5.57,5.29,5.85,26.11,True
+sap/erp,ERP/fintech,4.06,9.22,5.16,4.78,5.54,21.18,True
+devops/docker/k8s,cloud,0.44,3.05,2.61,2.45,2.78,18.68,True
+python,data/AI,1.05,3.06,2.01,1.81,2.22,14.07,True
+leadership/team mgmt,non-technical,3.12,5.02,1.9,1.58,2.22,10.18,True
+crm/salesforce,digital tools,1.33,2.86,1.53,1.31,1.75,10.91,True
+excel/spreadsheets,digital tools,1.16,2.38,1.22,1.02,1.42,9.49,True
+project/product mgmt,non-technical,2.47,3.49,1.02,0.74,1.3,6.47,True
+generative AI/LLM,GenAI,0.03,0.87,0.83,0.76,0.91,11.23,True
+big data,data/AI,0.76,1.48,0.73,0.56,0.89,7.13,True
+tally/gst,ERP/fintech,0.59,1.23,0.64,0.49,0.78,6.88,True
+power bi/tableau,data/AI,0.24,0.81,0.57,0.47,0.67,7.76,True
+machine learning,data/AI,0.33,0.8,0.47,0.36,0.59,6.34,True
+collaboration tools,collaboration,0.2,0.6,0.4,0.31,0.49,6.28,True
+payments/upi/fintech,ERP/fintech,0.25,0.41,0.16,0.07,0.25,2.91,False
+data analytics,data/AI,4.02,4.06,0.04,-0.3,0.38,0.24,False
+communication,non-technical,10.46,10.33,-0.13,-0.66,0.41,-0.46,False
+digital marketing/seo,digital marketing,2.19,1.66,-0.53,-0.78,-0.28,-4.56,True
+javascript/react,IT,5.09,4.31,-0.79,-1.16,-0.41,-4.29,True
+e-commerce,digital marketing,2.1,0.69,-1.41,-1.64,-1.17,-16.24,True
+java,IT,7.21,4.77,-2.44,-2.88,-2.01,-12.37,True
+sql,data/AI,6.57,3.96,-2.61,-3.03,-2.2,-14.28,True
+mobile app dev,IT,3.9,1.02,-2.88,-3.19,-2.57,-26.06,True

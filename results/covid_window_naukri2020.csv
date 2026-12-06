@@ -1,0 +1,5 @@
+split,n_pre,n_post,n_sig_bonf,max_abs_z,top_up,top_down,note
+placebo 2020-02-20,9776.0,4819.0,8.0,5.6,cloud (aws/azure/gcp),communication,
+COVID 2020-03-24 (lockdown),15947.0,1646.0,1.0,4.2,devops/docker/k8s,sql,
+placebo 2020-04-25,18384.0,1222.0,0.0,2.8,devops/docker/k8s,sql,
+placebo 2020-05-15,,,,,,,too few ads

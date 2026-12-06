@@ -1,0 +1,5 @@
+series,n_points,K,r,midpoint_year,mae_logistic_pp,mae_last_value_pp,mae_linear_pp,n_backtests
+Python,8,0.6,0.39,2018.0,3.6,3.3,5.1,4
+AWS,8,0.6,0.34,2019.2,3.0,2.2,4.0,4
+Azure,8,0.6,0.2,2026.7,3.8,1.7,1.7,4
+Docker,7,1.0,0.29,2024.2,9.5,9.0,8.5,3

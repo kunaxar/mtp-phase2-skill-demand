@@ -1,0 +1,29 @@
+occupation,skill,s2016,s2025,diff_pp
+software/IT,mobile app dev,10.21,2.91,-7.3
+software/IT,sql,16.22,10.0,-6.22
+software/IT,cloud (aws/azure/gcp),2.96,16.13,13.17
+software/IT,sap/erp,7.89,21.6,13.71
+data/analytics,data analytics,29.8,22.13,-7.67
+data/analytics,communication,10.72,9.32,-1.4
+data/analytics,power bi/tableau,0.79,5.28,4.49
+data/analytics,cloud (aws/azure/gcp),0.56,6.51,5.94
+finance/accounting,data analytics,6.3,3.93,-2.37
+finance/accounting,e-commerce,1.3,0.67,-0.63
+finance/accounting,excel/spreadsheets,2.61,6.36,3.76
+finance/accounting,communication,5.97,12.15,6.17
+marketing/sales,digital marketing/seo,8.76,6.59,-2.17
+marketing/sales,e-commerce,2.5,0.9,-1.6
+marketing/sales,leadership/team mgmt,2.72,4.16,1.44
+marketing/sales,crm/salesforce,1.14,6.02,4.88
+HR/admin,sql,2.04,0.47,-1.57
+HR/admin,data analytics,3.06,2.1,-0.96
+HR/admin,cloud (aws/azure/gcp),1.09,2.88,1.79
+HR/admin,leadership/team mgmt,2.92,5.87,2.95
+operations/management,e-commerce,2.39,0.8,-1.59
+operations/management,communication,9.29,7.74,-1.55
+operations/management,sap/erp,3.03,6.72,3.69
+operations/management,cloud (aws/azure/gcp),1.65,5.46,3.81
+education/teaching,mobile app dev,0.69,0.1,-0.6
+education/teaching,project/product mgmt,0.46,0.0,-0.46
+education/teaching,leadership/team mgmt,0.58,1.55,0.97
+education/teaching,communication,4.75,18.3,13.55

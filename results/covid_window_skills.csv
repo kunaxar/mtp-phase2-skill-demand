@@ -1,0 +1,24 @@
+,pre_pct,post_pct,diff_pp,z
+python,1.91,2.55,0.64,1.78
+sql,6.81,4.13,-2.68,-4.18
+java,6.75,6.14,-0.61,-0.94
+javascript/react,7.12,5.83,-1.29,-1.95
+mobile app dev,3.62,3.16,-0.47,-0.97
+excel/spreadsheets,1.34,1.52,0.18,0.61
+power bi/tableau,0.59,0.49,-0.1,-0.53
+sap/erp,3.9,3.28,-0.62,-1.25
+tally/gst,1.27,0.97,-0.29,-1.03
+payments/upi/fintech,0.43,0.3,-0.12,-0.74
+cloud (aws/azure/gcp),3.56,4.31,0.75,1.55
+devops/docker/k8s,1.29,1.82,0.54,1.81
+data analytics,3.39,3.46,0.08,0.16
+machine learning,0.57,0.61,0.04,0.19
+big data,1.05,1.46,0.41,1.53
+generative AI/LLM,0.04,0.0,-0.04,-0.79
+digital marketing/seo,1.98,1.88,-0.1,-0.27
+e-commerce,1.16,1.34,0.18,0.63
+collaboration tools,0.43,0.49,0.06,0.35
+crm/salesforce,1.53,1.76,0.23,0.72
+communication,11.46,11.6,0.15,0.18
+leadership/team mgmt,2.72,3.1,0.38,0.89
+project/product mgmt,2.92,2.55,-0.36,-0.84
