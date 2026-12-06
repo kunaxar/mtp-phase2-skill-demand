@@ -1,0 +1,28 @@
+skill,spearman_time
+python,0.5
+sql,-0.2
+java,0.1
+javascript/react,-0.5
+mobile app dev,-0.5
+excel/spreadsheets,-0.6
+power bi/tableau,-0.2
+sap/erp,0.5
+tally/gst,-0.67
+payments/upi/fintech,-0.3
+cloud (aws/azure/gcp),0.1
+devops/docker/k8s,-0.2
+data analytics,-0.2
+machine learning,0.7
+big data,0.6
+generative AI/LLM,1.0
+digital marketing/seo,-0.6
+e-commerce,-0.7
+collaboration tools,0.1
+crm/salesforce,-0.7
+communication,-0.7
+leadership/team mgmt,0.3
+project/product mgmt,-0.36
+remote/hybrid work,-0.7
+cybersecurity,-0.05
+5G/IoT/telecom tech,-0.62
+RPA/automation,0.1
