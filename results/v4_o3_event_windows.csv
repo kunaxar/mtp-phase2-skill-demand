@@ -1,0 +1,17 @@
+window,exposed,event_skills,mean_did_pp,lo,hi,pctile_vs_random,n_pre,n_post
+2020->2023 (5-6 mo after),digital top3,ChatGPT Nov 2022,-0.02,-0.15,0.12,69,3308,161911
+2020->2023 (5-6 mo after),digital top3,5G Oct 2022,-0.68,-1.08,-0.22,32,3308,161911
+2020->2023 (5-6 mo after),AIOE top3,ChatGPT Nov 2022,-0.4,-0.97,0.12,14,3308,161911
+2020->2023 (5-6 mo after),AIOE top3,5G Oct 2022,0.94,0.59,1.29,82,3308,161911
+2020->2024,digital top3,ChatGPT Nov 2022,0.25,0.09,0.39,94,3308,90201
+2020->2024,digital top3,5G Oct 2022,-1.6,-2.09,-1.13,14,3308,90201
+2020->2024,AIOE top3,ChatGPT Nov 2022,2.38,1.67,3.13,87,3308,90201
+2020->2024,AIOE top3,5G Oct 2022,0.69,0.3,1.07,46,3308,90201
+2023->2024 (post-event drift),digital top3,ChatGPT Nov 2022,0.28,0.18,0.33,82,161911,90201
+2023->2024 (post-event drift),digital top3,5G Oct 2022,-0.93,-1.25,-0.61,20,161911,90201
+2023->2024 (post-event drift),AIOE top3,ChatGPT Nov 2022,2.77,2.38,3.18,90,161911,90201
+2023->2024 (post-event drift),AIOE top3,5G Oct 2022,-0.24,-0.41,-0.03,17,161911,90201
+2020->2025,digital top3,ChatGPT Nov 2022,0.31,0.12,0.45,88,3308,68562
+2020->2025,digital top3,5G Oct 2022,-0.72,-1.08,-0.34,29,3308,68562
+2020->2025,AIOE top3,ChatGPT Nov 2022,-0.34,-0.93,0.24,11,3308,68562
+2020->2025,AIOE top3,5G Oct 2022,0.96,0.63,1.23,90,3308,68562
