@@ -1,0 +1,5 @@
+window,exposed,exposed_groups,event,mean_did_pp,lo,hi,pctile_vs_random,n_pre,n_post,n_exposed_pre
+PLACEBO Naukri Mar 2023 -> Apr 2023,digital top3,"data/analytics, software/IT, operations/management",ChatGPT Nov 2022,0.01,-0.02,0.05,67,73498,88413,48082
+PLACEBO Naukri Mar 2023 -> Apr 2023,digital top3,"data/analytics, software/IT, operations/management",5G Oct 2022,-0.07,-0.17,0.04,54,73498,88413,48082
+PLACEBO Naukri Mar 2023 -> Apr 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",ChatGPT Nov 2022,-0.17,-0.3,-0.05,31,73498,88413,9834
+PLACEBO Naukri Mar 2023 -> Apr 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",5G Oct 2022,-0.0,-0.11,0.1,53,73498,88413,9834

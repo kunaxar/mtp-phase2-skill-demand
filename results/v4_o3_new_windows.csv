@@ -1,0 +1,10 @@
+window,exposed,exposed_groups,event,mean_did_pp,lo,hi,pctile_vs_random,n_pre,n_post,n_exposed_pre
+Naukri May 2022 -> Mar 2023,digital top3,"data/analytics, software/IT, operations/management",ChatGPT Nov 2022,-0.55,-0.72,-0.3,16,22333,73498,21068
+Naukri May 2022 -> Mar 2023,digital top3,"data/analytics, software/IT, operations/management",5G Oct 2022,-0.19,-0.35,0.0,29,22333,73498,21068
+Naukri May 2022 -> Mar 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",ChatGPT Nov 2022,-3.18,-3.74,-2.66,12,22333,73498,3263
+Naukri May 2022 -> Mar 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",5G Oct 2022,0.7,0.49,0.91,85,22333,73498,3263
+Naukri May 2022 -> Apr 2023,digital top3,"data/analytics, software/IT, operations/management",ChatGPT Nov 2022,-0.53,-0.73,-0.32,21,22333,88413,21068
+Naukri May 2022 -> Apr 2023,digital top3,"data/analytics, software/IT, operations/management",5G Oct 2022,-0.26,-0.44,-0.09,34,22333,88413,21068
+Naukri May 2022 -> Apr 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",ChatGPT Nov 2022,-3.35,-3.84,-2.9,11,22333,88413,3263
+Naukri May 2022 -> Apr 2023,AIOE top3,"data/analytics, finance/accounting, HR/admin",5G Oct 2022,0.69,0.49,0.89,83,22333,88413,3263
+Monster 2019 -> Monster Sep20-Aug21,digital top3,"data/analytics, software/IT, operations/management",COVID Mar 2020,3.33,3.05,3.6,94,17320,10306,10853
