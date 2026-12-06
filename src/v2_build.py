@@ -19,10 +19,12 @@ def sel(A,p):
     elif p=='naukri25': d=A[s=='naukri2025']
     elif p=='naukri23apr': d=A[s=='naukri2023_Apr']
     elif p=='naukri24jan': d=A[s=='naukri2024_Jan']
+    elif p=='naukri22may': d=A[s=='naukri2022_May']
+    elif p=='monster21': d=A[s=='monster2021']
     elif p=='naukri24jun': d=A[s=='naukri2024_Jun']
     return d
 p=sys.argv[1]
-A=pd.read_pickle('data/panel_new.pkl' if p in ('naukri23apr','naukri24jan','naukri24jun') else 'data/panel.pkl'); d=sel(A,p).copy(); del A
+A=pd.read_pickle('data/panel_new.pkl' if p in ('naukri23apr','naukri24jan','naukri24jun','naukri22may','monster21') else 'data/panel.pkl'); d=sel(A,p).copy(); del A
 d['occ']=d.title.map(group); d=d[d.occ.isin(WC)]
 nraw=len(d)
 if len(d)>CAP: d=d.sample(CAP,random_state=1)
