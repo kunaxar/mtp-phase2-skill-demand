@@ -1,0 +1,7 @@
+skill,obs_last,last_value,linear,logistic_low,logistic_base,logistic_high,err_last_value,err_linear,err_logistic_low,err_logistic_base,err_logistic_high
+cloud (aws/azure/gcp),8.24,9.07,14.13,12.76,19.74,26.32,0.83,5.89,4.52,11.5,18.08
+devops/docker/k8s,3.42,2.99,4.88,4.29,7.06,10.1,0.43,1.46,0.87,3.64,6.68
+machine learning,0.96,0.63,1.01,1.09,1.14,1.27,0.33,0.05,0.13,0.18,0.31
+generative AI/LLM,1.03,0.0,0.0,0.0,0.0,0.0,1.03,1.03,1.03,1.03,1.03
+python,3.57,2.3,3.64,3.14,4.17,4.77,1.27,0.07,0.43,0.6,1.2
+power bi/tableau,0.78,0.97,1.54,1.66,2.05,2.65,0.19,0.76,0.88,1.27,1.87

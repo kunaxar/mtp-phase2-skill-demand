@@ -1,0 +1,28 @@
+skill,share_2015_17,share_2025,d_pp,ci_lo_firmcluster,ci_hi_firmcluster,ci_lo_iid,ci_hi_iid,sig_firmcluster,sig_iid,ci_width_ratio
+python,1.078,3.638,2.56,2.088,3.066,2.342,2.766,True,True,2.308
+sql,6.491,4.132,-2.359,-3.27,-1.479,-2.772,-1.971,True,True,2.238
+java,7.212,4.794,-2.418,-3.645,-1.14,-2.885,-2.0,True,True,2.831
+javascript/react,5.088,4.173,-0.915,-1.703,-0.055,-1.309,-0.513,True,True,2.071
+mobile app dev,3.947,1.009,-2.938,-3.441,-2.475,-3.232,-2.646,True,True,1.649
+excel/spreadsheets,1.096,2.197,1.1,0.693,1.51,0.91,1.296,True,True,2.118
+power bi/tableau,0.226,0.809,0.584,0.433,0.727,0.482,0.684,True,True,1.455
+sap/erp,3.991,8.901,4.91,1.263,8.923,4.519,5.277,True,True,10.11
+tally/gst,0.583,1.177,0.594,0.281,0.96,0.446,0.727,True,True,2.414
+payments/upi/fintech,0.213,0.366,0.153,0.018,0.313,0.066,0.237,True,True,1.729
+cloud (aws/azure/gcp),1.692,8.249,6.558,5.568,7.593,6.291,6.85,True,True,3.624
+devops/docker/k8s,0.457,3.401,2.944,2.353,3.758,2.775,3.118,True,True,4.101
+data analytics,2.976,3.425,0.448,-0.192,1.009,0.138,0.717,False,True,2.073
+machine learning,0.345,0.955,0.611,0.408,0.785,0.483,0.727,True,True,1.54
+big data,0.915,2.178,1.263,0.879,1.673,1.081,1.448,True,True,2.164
+generative AI/LLM,0.013,1.047,1.035,0.863,1.19,0.956,1.115,True,True,2.06
+digital marketing/seo,2.18,1.615,-0.566,-0.989,-0.099,-0.827,-0.331,True,True,1.797
+e-commerce,1.967,0.595,-1.372,-1.701,-1.061,-1.604,-1.149,True,True,1.409
+collaboration tools,0.201,0.735,0.535,0.274,0.911,0.439,0.63,True,True,3.329
+crm/salesforce,1.297,2.722,1.425,1.021,1.812,1.218,1.633,True,True,1.911
+communication,10.482,9.879,-0.604,-2.378,1.176,-1.141,-0.056,False,True,3.275
+leadership/team mgmt,3.108,4.807,1.7,0.832,2.529,1.406,1.995,True,True,2.883
+project/product mgmt,2.469,3.566,1.097,0.559,1.702,0.824,1.379,True,True,2.058
+remote/hybrid work,0.075,0.881,0.806,0.499,1.198,0.727,0.885,True,True,4.419
+cybersecurity,0.407,0.795,0.388,0.193,0.596,0.269,0.503,True,True,1.725
+5G/IoT/telecom tech,0.414,0.334,-0.08,-0.213,0.066,-0.193,0.019,False,False,1.313
+RPA/automation,0.727,1.187,0.46,0.23,0.676,0.308,0.603,True,True,1.51

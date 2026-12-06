@@ -1,0 +1,7 @@
+exposed groups,which,did_pp,ci_lo,ci_hi
+top-2,"data/analytics, software/IT",1.73,1.12,2.49
+top-3 (main),"data/analytics, software/IT, operations/management",1.34,0.62,2.07
+top-4,"data/analytics, software/IT, operations/management, education/teaching",1.41,0.67,2.04
+top-3 without data/analytics,"software/IT, operations/management",1.32,0.66,1.95
+top-3 without software/IT,"data/analytics, operations/management",-1.12,-1.6,-0.66
+top-3 without operations/management,"data/analytics, software/IT",1.73,1.15,2.43

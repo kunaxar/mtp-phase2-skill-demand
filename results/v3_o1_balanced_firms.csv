@@ -1,0 +1,28 @@
+skill,d_pp_balanced,ci_lo,ci_hi,d_pp_main,same_sign,sig
+python,1.5,0.28,6.24,2.56,True,True
+sql,-4.02,-6.08,1.73,-2.36,True,False
+java,-6.04,-9.49,1.38,-2.42,True,False
+javascript/react,-2.24,-4.04,2.9,-0.92,True,False
+mobile app dev,-1.83,-3.04,-0.01,-2.94,True,True
+excel/spreadsheets,0.71,0.05,2.01,1.1,True,True
+power bi/tableau,0.01,-0.5,0.77,0.58,True,False
+sap/erp,9.68,-2.46,14.54,4.91,True,False
+tally/gst,-0.1,-0.49,0.36,0.59,False,False
+payments/upi/fintech,-0.1,-0.49,0.6,0.15,False,False
+cloud (aws/azure/gcp),6.34,4.89,11.88,6.56,True,True
+devops/docker/k8s,1.82,0.97,5.28,2.94,True,True
+data analytics,-0.16,-2.71,2.22,0.45,False,False
+machine learning,1.1,0.54,1.51,0.61,True,True
+big data,1.18,0.34,4.03,1.26,True,True
+generative AI/LLM,1.6,1.18,2.71,1.03,True,True
+digital marketing/seo,-0.53,-1.2,0.25,-0.57,True,False
+e-commerce,-2.29,-3.56,-0.98,-1.37,True,True
+collaboration tools,-0.11,-0.44,0.69,0.54,False,False
+crm/salesforce,0.9,-2.27,2.42,1.42,True,False
+communication,-3.6,-7.0,2.24,-0.6,True,False
+leadership/team mgmt,0.01,-1.76,5.39,1.7,True,False
+project/product mgmt,-1.19,-2.54,1.62,1.1,False,False
+remote/hybrid work,0.29,0.07,1.1,0.81,True,True
+cybersecurity,-0.01,-0.36,1.21,0.39,False,False
+5G/IoT/telecom tech,-0.31,-0.71,0.5,-0.08,True,False
+RPA/automation,0.41,-0.38,1.27,0.46,True,False

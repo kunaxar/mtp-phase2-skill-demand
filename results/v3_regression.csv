@@ -1,0 +1,17 @@
+event,exposure,term,coef,se,lo,hi,firms,n
+GST Jul 2017,digital-intensity top3,"post x exposed (event-skill index, pp)",-0.58,0.25,-1.06,-0.09,14816,40836
+GST Jul 2017,digital-intensity top3,"post (all groups, pp)",0.54,0.17,0.21,0.87,14816,40836
+COVID Mar 2020 (Naukri),digital-intensity top3,"post x exposed (event-skill index, pp)",1.25,0.31,0.63,1.86,9661,28184
+COVID Mar 2020 (Naukri),digital-intensity top3,"post (all groups, pp)",0.25,0.24,-0.22,0.72,9661,28184
+COVID Mar 2020 (Indeed),digital-intensity top3,"post x exposed (event-skill index, pp)",0.26,0.51,-0.74,1.25,15961,48252
+COVID Mar 2020 (Indeed),digital-intensity top3,"post (all groups, pp)",0.54,0.28,-0.01,1.08,15961,48252
+5G Oct 2022,digital-intensity top3,"post x exposed (event-skill index, pp)",-0.66,0.33,-1.32,-0.01,20154,76806
+5G Oct 2022,digital-intensity top3,"post (all groups, pp)",0.14,0.05,0.04,0.23,20154,76806
+ChatGPT Nov 2022,digital-intensity top3,"post x exposed (event-skill index, pp)",-0.03,0.08,-0.18,0.13,20154,76806
+ChatGPT Nov 2022,digital-intensity top3,"post (all groups, pp)",0.0,0.0,-0.0,0.0,20154,76806
+ChatGPT Nov 2022,AIOE top3,"post x exposed (event-skill index, pp)",-0.3,0.33,-0.94,0.35,20154,76806
+ChatGPT Nov 2022,AIOE top3,"post (all groups, pp)",0.03,0.03,-0.03,0.08,20154,76806
+ChatGPT (to Sep 2025),digital-intensity top3,"post x exposed (event-skill index, pp)",0.38,0.1,0.18,0.58,15625,71870
+ChatGPT (to Sep 2025),digital-intensity top3,"post (all groups, pp)",0.05,0.02,0.02,0.08,15625,71870
+ChatGPT (to Sep 2025),AIOE top3,"post x exposed (event-skill index, pp)",-0.01,0.34,-0.67,0.65,15625,71870
+ChatGPT (to Sep 2025),AIOE top3,"post (all groups, pp)",0.32,0.06,0.21,0.44,15625,71870
