@@ -1,31 +1,23 @@
 # MTP: Technological Change and Skill Demand Shifts in India's White-Collar Occupations
 
-Kunal Vardani (2022IMG-032), supervisor Prof. Manoj Patwardhan, ABV-IIITM Gwalior. Title as in Phase 1 (unchanged).
+Evidence from online job vacancies. Kunal Vardani (2022IMG-032), supervisor Prof. Manoj Patwardhan, ABV-IIITM Gwalior. MTP Phase 2 (due 7 Dec 2026). Title as in Phase 1 (unchanged).
 
-## Layout
-- `src/naukri22k_event_study.py` pre/post Sept 2016 keyword-share comparison (Naukri 22K).
-- `src/so_india_series.py` Stack Overflow survey, India technology use 2018-2025.
-- `src/occupation_rules.py` rule-based occupation grouping pilot (v0, not yet scored).
-- `results/` CSV outputs and the 50-title pilot sample. `report/` Phase 2 report (LaTeX + PDF).
-- `docs/slides_outline.md` Phase 2 presentation outline.
+## Status (6 Dec 2026): final Phase 2 set
+- Report: `report/MTP_Phase2_Report_draft.pdf` (64 pages) and `.docx`.
+- Slides: `report/MTP_Phase2_Slides.pdf` (23 slides) and `.pptx`.
+- All numbers in them are computed by the scripts in this repo from real public data. Results are descriptive. COVID (Naukri) and ChatGPT-to-2025 survive multiple-testing correction but neither beats random skill sets, so no event effect is claimed; leadership and project-management changes depend on rule wording.
+- Latest addition (report section 7.10, slide 18): three free Kaggle Naukri crawls (Apr 2023, Jan 2024, Jun 2024; +178,614 white-collar ads). The 2024 crawls are 75% software/IT, so only O1 inside software/IT is re-run on them; O2 and O3 cannot be.
 
-## Data (not committed; download into `data/`)
-- `li.csv`: HF xanderios/linkedin-job-postings (mirror, 33,246 rows, Aug-Nov 2023, ~no India rows).
-- `naukri22k.csv`: HF jason1966/PromptCloudHQ_jobs-on-naukricom (22,000 rows, Nov 2015-Jan 2017).
-- `so2018.csv`..`so2025.csv`: HF yeper/stack-overflow-developer-survey `survey_<year>.csv`.
-Kaggle sets named in the proposal still need a Kaggle login. Mirrors may differ from Kaggle versions.
+## Objectives (from Phase 1 slides)
+O1 rising/declining skills; O2 occupations ranked by skill change; O3 six technology events (GST, COVID, 5G, ChatGPT, ...) tested with a benchmark; O4 diffusion projections (leave-last-out backtest); O5 affected vs not affected.
 
-## Run
-`python src/naukri22k_event_study.py && python src/so_india_series.py && python src/occupation_rules.py`
+## Data (not committed, licences; see report Chapter 5)
+Kaggle/PromptCloud/riteshmn Naukri, Indeed, Monster and LinkedIn India crawls (2015-17, 2019, 2020, 2021, 2023, 2024), Naukri Sept 2025 (Hugging Face copy), Stack Overflow survey 2018-2025 (Hugging Face), Felten-Raj-Seamans AIOE (GitHub AIOE-Data/AIOE). Put raw files under `data/` or the Kaggle cache paths used in `src/load_all.py` and `src/v4_newdata.py`.
 
-## Status
-Descriptive pilot only. No causal claims. See report section "What remains".
+## Run (from repo root, `PYTHONPATH=src`)
+1. `python src/load_all.py` builds `data/panel.pkl`; `python src/v4_newdata.py` builds `data/panel_new.pkl` (2023-24 additions).
+2. `python src/v2_build.py PERIOD` for each period (naukri15_17, monster19, naukri_pre20, naukri_octdec20, indeed20, indeed21, naukri23, linkedin23, naukri25, naukri23apr, naukri24jan, naukri24jun).
+3. `python src/v2_analysis.py` (O1-O5, `results/v2_*.csv`), then `v3_*.py` (robustness: employer-clustered intervals, balanced employers, multiple testing, dictionary expansion, tightened rules; `results/v3_*.csv`), then `v4_newdata_analysis.py` and `v4_within_it.py` (`results/v4_*.csv`).
+4. `python src/v2_figures.py`; rebuild report with `src/build_report.py` (run twice with `src/make_pages.py` between) and slides with `src/build_deck.py`.
 
-## Kaggle data (added 6 Dec 2026)
-`src/kaggle_2020_covid.py` reads the Kaggle originals (Naukri 2020, Indeed India 2020) from `/downloads/kg/` (kagglehub: `promptcloud/naukri-job-listing-dataset-2020`, `promptcloud/indeed-india-job-dataset`). Data files are not in the repo. Outputs: `results/covid_window_*.csv`, `results/skill_path_three_periods.csv`, `results/kaggle2020_profile.csv`.
-
-## Final Phase 2 run (6 Dec 2026)
-- `src/load_all.py` builds the panel; `src/v2_build.py PERIOD` and `src/v2_analysis.py` run the multi-period O1 to O5 analysis (results/v2_*.csv); `src/v2_figures.py` makes figures 10 to 12.
-- Hand validation: results/validation_skill_precision.csv (324 sampled matches) and results/validation_occupation_mapping.csv (140 titles, two rounds).
-- Felten-Raj-Seamans AI exposure data is public (GitHub AIOE-Data/AIOE); not redistributed here.
-- Data files are not in the repository (licences). Cross-crawl comparisons are descriptive.
+Hand validation files: `results/validation_*.csv`, `results/v3_validation_recheck.csv`, `results/v3_strict_rules_draw.csv`. Earlier pilot scripts (`naukri22k_event_study.py`, `so_india_series.py`) are kept for the Chapter 7 pilot tables.
