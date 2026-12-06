@@ -1,24 +1,24 @@
 skill,dec2024,sep2025,diff_pp,z
-javascript/react,26.09,19.66,-6.43,-16.36
-sql,26.96,22.2,-4.76,-11.81
-project/product mgmt,22.77,18.66,-4.11,-10.84
-cloud (aws/azure/gcp),27.84,24.18,-3.66,-8.89
-java,19.95,17.38,-2.57,-7.03
-mobile app dev,5.91,3.41,-2.5,-12.75
-machine learning,6.31,3.83,-2.48,-12.13
-python,19.78,17.41,-2.37,-6.5
-devops/docker/k8s,17.18,15.64,-1.54,-4.43
-communication,17.13,16.07,-1.05,-3.02
-digital marketing/seo,1.59,1.15,-0.44,-4.07
-e-commerce,1.41,0.99,-0.43,-4.19
-big data,6.24,5.94,-0.3,-1.33
-payments/upi/fintech,0.73,0.64,-0.08,-1.1
-crm/salesforce,3.93,3.91,-0.02,-0.11
-collaboration tools,3.21,3.34,0.13,0.77
-tally/gst,0.04,0.32,0.28,6.94
-power bi/tableau,3.0,3.74,0.74,4.35
-generative AI/LLM,1.94,2.71,0.77,5.4
-data analytics,10.24,11.17,0.93,3.21
-leadership/team mgmt,9.84,10.78,0.93,3.27
-excel/spreadsheets,1.93,3.61,1.68,10.77
-sap/erp,14.66,21.0,6.34,17.54
+javascript/react,24.17,18.42,-5.75,-15.77
+sql,28.57,23.03,-5.54,-14.2
+project/product mgmt,22.23,19.27,-2.96,-8.17
+cloud (aws/azure/gcp),31.68,29.03,-2.65,-6.45
+mobile app dev,5.42,3.28,-2.13,-11.8
+machine learning,6.92,4.85,-2.07,-9.88
+java,19.17,17.37,-1.8,-5.22
+python,22.18,20.43,-1.74,-4.77
+communication,16.88,15.45,-1.43,-4.34
+data analytics,10.97,9.69,-1.28,-4.7
+digital marketing/seo,1.45,0.63,-0.82,-9.2
+devops/docker/k8s,18.32,17.85,-0.47,-1.37
+e-commerce,1.22,0.79,-0.43,-4.86
+big data,9.1,8.7,-0.4,-1.56
+payments/upi/fintech,0.67,0.56,-0.11,-1.65
+power bi/tableau,3.32,3.28,-0.04,-0.26
+crm/salesforce,4.09,4.17,0.09,0.49
+tally/gst,0.03,0.24,0.21,6.34
+excel/spreadsheets,1.47,2.11,0.64,5.32
+collaboration tools,3.13,4.07,0.95,5.64
+leadership/team mgmt,10.04,11.04,1.01,3.66
+generative AI/LLM,2.03,3.28,1.25,8.6
+sap/erp,13.51,19.43,5.93,17.77

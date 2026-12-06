@@ -1,8 +1,8 @@
 ,shock_mean_abs_pp,n_skills_up_gt1pp,n_skills_down_lt-1pp
-software/IT,3.18,8,5
-data/analytics,1.93,9,2
-finance/accounting,1.0,5,1
-operations/management,0.95,4,2
+data/analytics,3.39,12,2
+software/IT,3.31,10,6
+finance/accounting,0.9,5,0
+operations/management,0.88,4,2
 education/teaching,0.85,1,0
 marketing/sales,0.67,4,2
-HR/admin,0.56,3,1
+HR/admin,0.45,2,1
