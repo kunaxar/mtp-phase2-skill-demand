@@ -50,7 +50,7 @@ for r_ in tb.rows:
 note(s,'Same six events as the Phase 1 slides. Events tested with same-platform samples, difference-in-differences and benchmarks.',y=6.2)
 # 3
 s=slide('Data obtained and profiled',3)
-bar(s,['Naukri 2015-17','Naukri 2020 (two files)','Indeed 2020','Naukri Sept 2025','White-collar 2015-17','White-collar Dec19-Mar20','White-collar 2025 (sampled)'],[21977,29570+29847,5000,97679,15960,24876,30000],.6,1.5,7.2,4.6,'Number of ads',fmt='#,##0')
+bar(s,['Naukri 2015-17','Naukri 2020 (two files)','Indeed 2020','Naukri Sept 2025','White-collar 2015-17','White-collar Dec19-Mar20','White-collar 2025'],[21977,29570+29847,5000,97679,15960,24876,68562],.6,1.5,7.2,4.6,'Number of ads',fmt='#,##0')
 bullets(s,["Kaggle account created; Kaggle originals used where they hold Indian ads, Hugging Face copies for 2025 and Stack Overflow","2015-17: Nov 2015 to Jan 2017, uneven months","2025: uploads of 23 to 31 Sept 2025","Stack Overflow survey, India, 2018 to 2025","Added today: Monster 2019, Naukri Oct-Dec 2020, Indeed 2021, Naukri Mar 2023, LinkedIn India 2023-24, AIOE exposure file"],x=8,y=1.7,w=5,sz=17)
 note(s,'Nine samples in the analysis. Oct-Dec 2020 has 3,308 white-collar ads; Mar 2023 text is about 90 characters; LinkedIn India has 744.')
 # 4
@@ -104,7 +104,7 @@ note(s,'27 skill groups, equal-length text, white-collar titles. 30,000-ad cap p
 ed=pd.read_csv('results/v2_event_did.csv'); ed=ed[ed.exposure=='digital-intensity top3']
 s=slide('O3: exposed vs less-exposed, six events',0)
 img(s,'figures/f11_event_did.png',.5,1.45,w=7.4)
-bullets(s,["Method: difference-in-differences on event-relevant skills, bootstrap 95% interval","Benchmark: random sets of skills and within-period placebo","COVID (Naukri): +1.34 pp [0.89, 1.78], but 84th percentile of random skill sets: general digital drift","GST -0.71 (wrong sign); 5G -0.67; ChatGPT -0.04, AI-exposure version -0.27 [-0.90, 0.23]","Conclusion: no event-specific effect is distinguishable"],x=8.1,y=1.5,w=5.0,sz=14)
+bullets(s,["Method: difference-in-differences on event-relevant skills, bootstrap 95% interval","Benchmark: random sets of skills and within-period placebo","COVID (Naukri): +1.34 pp [0.89, 1.78], but 84th percentile of random skill sets: general digital drift","GST -0.71 (wrong sign); 5G -0.64; ChatGPT -0.03, AI-exposure version -0.29 [-0.88, 0.25]","Conclusion: no event-specific effect is distinguishable"],x=8.1,y=1.5,w=5.0,sz=14)
 note(s,'Cross-crawl comparisons: descriptive. Digital India and Jio have no earlier sample.',y=6.3)
 # new: O2
 s=slide('O2: occupations ranked by skill-profile change',0)
@@ -122,7 +122,7 @@ note(s,'Python 29% to 57%, AWS 25% to 52%, AI tools 46% (2023) to 87% (2025). Lo
 # 11
 s=slide('Robustness: employer clustering, matched samples, controls',0)
 bullets(s,["All ads used (no 30,000 cap); intervals resample employers, not ads","COVID (Naukri): +1.34 baseline, +1.23 reweighted, +1.06 balanced employers, +0.96 both; every interval above zero; regression with occupation fixed effects +1.25 [0.63, 1.86]","But the 81st to 83rd percentile of random skill sets: a general digital drift, concentrated in software/IT ads (+2.0 pp)","GST, 5G, ChatGPT: signs flip or vanish in the balanced-employer design; AI exposure shows no earlier movement","O1: 24 of 27 skill changes stay significant under employer clustering (intervals about 2x wider); within the 239 employers present in both years, 21 of 27 keep the sign (cloud, DevOps, ML, GenAI hold)","COVID result depends on software/IT: drop it from the exposed group and the effect reverses (-1.12)"],sz=16)
-note(s,'Balanced design keeps only 106 to 839 employers present in both periods. No multiple-testing adjustment across six events.',y=6.4)
+note(s,'Balanced design keeps only 106 to 839 employers present in both periods. After Bonferroni/Holm across six events, COVID (Naukri) and ChatGPT-to-2025 stay significant, but neither beats random skill sets.',y=6.4)
 s=slide('What this means for managers',0)
 bullets(s,["Hiring: cloud (+6.6 pp), DevOps, Python and SAP/ERP are asked for far more than in 2016; Java, SQL and mobile app skills far less","Training: the change sits in software/IT and data/analytics; other white-collar groups moved much less","Events: COVID-19 lifted digital-skill wording, but no more than random skills; do not plan around a single event as the cause","Generative AI: about 1% of 2025 ads, from almost zero; early adoption in a few roles, not yet a broad change","Forecasts: a last-value assumption beat S-curve projections in the backtest; use current ad data, not a fitted curve"],sz=19)
 s=slide('O4: leave-last-out backtest of the projections',0)
