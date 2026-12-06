@@ -1,0 +1,163 @@
+pair,family,skill,d_pp,z,robust
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,python,1.04,8.5,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,sql,0.23,0.9,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,java,-0.11,-0.4,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,javascript/react,1.85,7.8,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,mobile app dev,-0.58,-3.0,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,excel/spreadsheets,0.11,1.0,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,power bi/tableau,0.35,5.7,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,sap/erp,-0.02,-0.1,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,tally/gst,0.58,6.3,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,payments/upi/fintech,0.25,4.4,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,cloud (aws/azure/gcp),2.65,16.1,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,devops/docker/k8s,1.09,11.5,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,data analytics,0.05,0.3,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,machine learning,0.32,4.6,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,big data,0.57,5.3,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,generative AI/LLM,0.01,0.6,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,digital marketing/seo,-0.29,-2.0,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,e-commerce,-0.84,-6.5,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,collaboration tools,0.17,3.2,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,crm/salesforce,0.25,2.1,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,communication,-0.21,-0.7,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,leadership/team mgmt,0.06,0.4,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,project/product mgmt,0.5,3.1,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,remote/hybrid work,0.17,4.4,True
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,cybersecurity,0.08,1.2,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,5G/IoT/telecom tech,0.08,1.2,False
+GST Jul 2017 (Naukri 2015-17 vs Naukri Dec19-Mar20),long,RPA/automation,0.58,5.8,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,python,0.18,0.7,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,sql,-1.37,-3.3,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,java,-0.6,-1.3,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,javascript/react,-0.62,-1.4,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,mobile app dev,-1.37,-5.1,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,excel/spreadsheets,-0.09,-0.4,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,power bi/tableau,0.4,2.2,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,sap/erp,2.4,5.4,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,tally/gst,-0.58,-3.9,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,payments/upi/fintech,-0.31,-3.8,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,cloud (aws/azure/gcp),4.73,9.2,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,devops/docker/k8s,1.45,4.7,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,data analytics,1.36,3.6,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,machine learning,-0.03,-0.2,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,big data,0.75,2.8,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,generative AI/LLM,-0.02,-2.2,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,digital marketing/seo,-0.56,-2.6,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,e-commerce,0.23,1.1,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,collaboration tools,0.18,1.3,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,crm/salesforce,1.32,4.4,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,communication,-3.68,-7.8,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,leadership/team mgmt,0.21,0.6,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,project/product mgmt,4.8,10.1,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,remote/hybrid work,1.6,6.8,True
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,cybersecurity,0.51,2.9,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,5G/IoT/telecom tech,0.02,0.1,False
+COVID Mar 2020 (Naukri pre vs Naukri Oct-Dec 2020),long,RPA/automation,-0.06,-0.3,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,python,0.11,0.5,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,sql,-0.36,-1.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,java,0.04,0.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,javascript/react,0.38,1.0,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,mobile app dev,-0.23,-0.8,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,excel/spreadsheets,0.39,2.5,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,power bi/tableau,-0.02,-0.2,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,sap/erp,-0.35,-1.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,tally/gst,0.34,2.2,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,payments/upi/fintech,0.43,4.4,True
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,cloud (aws/azure/gcp),2.11,5.2,True
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,devops/docker/k8s,-0.16,-0.6,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,data analytics,-0.15,-0.4,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,machine learning,-0.1,-0.8,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,big data,-0.11,-0.6,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,generative AI/LLM,0.0,0.0,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,digital marketing/seo,-0.42,-1.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,e-commerce,0.02,0.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,collaboration tools,-0.0,-0.0,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,crm/salesforce,0.22,1.2,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,communication,-0.04,-0.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,leadership/team mgmt,-0.07,-0.2,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,project/product mgmt,-0.0,-0.0,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,remote/hybrid work,1.68,10.7,True
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,cybersecurity,-0.06,-0.4,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,5G/IoT/telecom tech,-0.18,-1.1,False
+COVID extra (Indeed Nov-Dec 2020 vs Apr-Sep 2021),long,RPA/automation,-0.47,-2.4,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,python,0.67,3.5,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,sql,0.42,1.7,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,java,-0.23,-0.6,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,javascript/react,0.33,1.0,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,mobile app dev,0.52,2.5,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,excel/spreadsheets,0.41,3.8,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,power bi/tableau,-0.24,-1.6,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,sap/erp,-2.74,-6.6,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,tally/gst,0.43,3.8,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,payments/upi/fintech,0.08,1.4,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,cloud (aws/azure/gcp),-1.6,-3.8,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,devops/docker/k8s,0.04,0.2,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,data analytics,-0.79,-2.7,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,machine learning,-0.09,-0.9,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,big data,-0.41,-2.0,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,generative AI/LLM,0.0,0.0,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,digital marketing/seo,1.44,8.1,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,e-commerce,-0.23,-1.6,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,collaboration tools,0.12,2.0,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,crm/salesforce,-0.63,-2.3,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,communication,3.24,16.8,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,leadership/team mgmt,0.12,0.8,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,project/product mgmt,1.13,6.1,True
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,remote/hybrid work,0.09,0.6,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,cybersecurity,-0.14,-0.9,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,5G/IoT/telecom tech,-0.03,-0.2,False
+5G Oct 2022 + ChatGPT Nov 2022 (Naukri Oct-Dec 2020 vs Mar 2023),short,RPA/automation,-0.0,-0.0,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,python,0.1,0.9,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,sql,-0.79,-7.4,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,java,-0.97,-6.0,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,javascript/react,-1.57,-11.2,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,mobile app dev,-1.13,-12.6,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,excel/spreadsheets,-0.19,-3.0,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,power bi/tableau,-0.11,-2.1,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,sap/erp,3.3,19.2,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,tally/gst,-0.12,-1.8,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,payments/upi/fintech,-0.05,-1.6,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,cloud (aws/azure/gcp),-0.09,-0.6,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,devops/docker/k8s,-0.23,-2.2,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,data analytics,-0.39,-3.7,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,machine learning,0.08,1.9,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,big data,0.05,0.6,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,generative AI/LLM,0.41,11.1,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,digital marketing/seo,-1.11,-10.5,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,e-commerce,-0.18,-3.9,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,collaboration tools,0.02,0.6,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,crm/salesforce,-0.46,-4.6,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,communication,-1.33,-9.0,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,leadership/team mgmt,0.35,4.4,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,project/product mgmt,-0.94,-9.2,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,remote/hybrid work,-0.21,-3.2,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,cybersecurity,-0.09,-1.4,False
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,5G/IoT/telecom tech,-0.14,-3.4,True
+after ChatGPT (Naukri Mar 2023 vs Sep 2025),short,RPA/automation,-0.13,-2.0,False
+2020 vs 2025 total (short text),short,python,0.77,4.0,True
+2020 vs 2025 total (short text),short,sql,-0.37,-1.6,False
+2020 vs 2025 total (short text),short,java,-1.2,-3.1,True
+2020 vs 2025 total (short text),short,javascript/react,-1.23,-3.7,True
+2020 vs 2025 total (short text),short,mobile app dev,-0.61,-3.0,True
+2020 vs 2025 total (short text),short,excel/spreadsheets,0.22,2.1,False
+2020 vs 2025 total (short text),short,power bi/tableau,-0.36,-2.3,False
+2020 vs 2025 total (short text),short,sap/erp,0.56,1.3,False
+2020 vs 2025 total (short text),short,tally/gst,0.3,2.8,False
+2020 vs 2025 total (short text),short,payments/upi/fintech,0.03,0.6,False
+2020 vs 2025 total (short text),short,cloud (aws/azure/gcp),-1.69,-4.0,True
+2020 vs 2025 total (short text),short,devops/docker/k8s,-0.19,-0.8,False
+2020 vs 2025 total (short text),short,data analytics,-1.18,-4.0,True
+2020 vs 2025 total (short text),short,machine learning,-0.01,-0.1,False
+2020 vs 2025 total (short text),short,big data,-0.36,-1.7,False
+2020 vs 2025 total (short text),short,generative AI/LLM,0.41,11.1,True
+2020 vs 2025 total (short text),short,digital marketing/seo,0.33,2.0,False
+2020 vs 2025 total (short text),short,e-commerce,-0.41,-2.9,False
+2020 vs 2025 total (short text),short,collaboration tools,0.14,2.4,False
+2020 vs 2025 total (short text),short,crm/salesforce,-1.09,-4.0,True
+2020 vs 2025 total (short text),short,communication,1.92,10.5,True
+2020 vs 2025 total (short text),short,leadership/team mgmt,0.47,3.1,True
+2020 vs 2025 total (short text),short,project/product mgmt,0.19,1.1,False
+2020 vs 2025 total (short text),short,remote/hybrid work,-0.13,-0.8,False
+2020 vs 2025 total (short text),short,cybersecurity,-0.22,-1.5,False
+2020 vs 2025 total (short text),short,5G/IoT/telecom tech,-0.16,-1.6,False
+2020 vs 2025 total (short text),short,RPA/automation,-0.13,-0.9,False

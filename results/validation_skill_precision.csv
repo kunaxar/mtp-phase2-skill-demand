@@ -1,0 +1,28 @@
+skill,sampled,correct,precision_pct,fix_applied,recheck_after_fix_correct_of_12
+python,12,12,100,none,
+sql,12,12,100,none,
+java,12,12,100,none,
+javascript_react,12,12,100,none,
+mobile_app_dev,12,11,92,none,
+excel_spreadsheets,12,11,92,"excluded ""to excel in""",12.0
+power_bi_tableau,12,12,100,none,
+sap_erp,12,12,100,none,
+tally_gst,12,12,100,none,
+payments_upi_fintech,12,9,75,"removed bare ""wallet"" (share of wallet), word-bounded fintech",10.0
+cloud,12,11,92,"excluded ""spring cloud""",11.0
+devops,12,12,100,none,
+data_analytics,12,9,75,"removed ""mis"" (MIS reporting is spreadsheet reporting)",10.0
+machine_learning,12,12,100,none,
+big_data,12,12,100,none,
+generative_ai_llm,12,4,33,"""rag"" needed a left word boundary; ""llm"" matched the law degree LL.M",12.0
+digital_marketing_seo,12,12,100,none,
+e_commerce,12,11,92,"removed bare ""marketplace""",11.0
+collaboration_tools,12,10,83,"""zoom"" only as zoom meeting/call/video",10.0
+crm_salesforce,12,12,100,none,
+communication,12,10,83,none,
+leadership_team_mgmt,12,10,83,none,
+project_product_mgmt,12,11,92,none,
+remote_hybrid_work,12,12,100,none,
+cybersecurity,12,12,100,none,
+g5_iot_telecom,12,10,83,"dropped ""telecom network/engineer"" (functional-area label)",10.0
+rpa_automation,12,12,100,none,

@@ -1,0 +1,19 @@
+skill,scenario,ceiling_pct,slope_logit_per_yr,fit_2025,obs_2025,proj_2026,proj_2027,proj_2028
+cloud (aws/azure/gcp),low,13.6,0.19,8.29,8.24,8.91,9.49,10.02
+cloud (aws/azure/gcp),base,18.1,0.17,8.41,8.24,9.19,9.96,10.72
+cloud (aws/azure/gcp),high,27.2,0.15,8.54,8.24,9.46,10.43,11.44
+devops/docker/k8s,low,5.1,0.18,2.7,3.42,2.93,3.15,3.36
+devops/docker/k8s,base,6.8,0.15,2.62,3.42,2.88,3.14,3.4
+devops/docker/k8s,high,10.3,0.14,2.58,3.42,2.85,3.14,3.44
+python,low,6.7,0.2,3.98,3.57,4.3,4.59,4.86
+python,base,8.9,0.17,4.01,3.57,4.39,4.77,5.15
+python,high,13.3,0.15,4.05,3.57,4.49,4.95,5.43
+machine learning,low,7.9,0.24,2.16,0.96,2.55,2.98,3.44
+machine learning,base,10.5,0.22,2.03,0.96,2.42,2.85,3.33
+machine learning,high,15.7,0.21,1.95,0.96,2.33,2.77,3.27
+generative AI/LLM,low,5.0,0.38,0.59,1.03,0.82,1.11,1.47
+generative AI/LLM,base,5.0,0.38,0.59,1.03,0.82,1.11,1.47
+generative AI/LLM,high,5.0,0.38,0.59,1.03,0.82,1.11,1.47
+remote/hybrid work,low,5.0,0.28,1.79,0.9,2.12,2.47,2.82
+remote/hybrid work,base,5.0,0.28,1.79,0.9,2.12,2.47,2.82
+remote/hybrid work,high,7.0,0.27,1.84,0.9,2.23,2.67,3.13

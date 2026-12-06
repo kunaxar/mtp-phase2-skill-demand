@@ -1,0 +1,7 @@
+max_base_share_pct,min_ratio,n_emergent,skills
+1,2,9,"power bi/tableau, tally/gst, devops/docker/k8s, machine learning, big data, generative AI/LLM, collaboration tools, remote/hybrid work, cybersecurity"
+1,3,5,"power bi/tableau, devops/docker/k8s, generative AI/LLM, collaboration tools, remote/hybrid work"
+1,5,3,"devops/docker/k8s, generative AI/LLM, remote/hybrid work"
+2,2,12,"python, power bi/tableau, tally/gst, cloud (aws/azure/gcp), devops/docker/k8s, machine learning, big data, generative AI/LLM, collaboration tools, crm/salesforce, remote/hybrid work, cybersecurity"
+2,3,7,"python, power bi/tableau, cloud (aws/azure/gcp), devops/docker/k8s, generative AI/LLM, collaboration tools, remote/hybrid work"
+2,5,3,"devops/docker/k8s, generative AI/LLM, remote/hybrid work"

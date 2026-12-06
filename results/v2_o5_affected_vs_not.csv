@@ -1,0 +1,8 @@
+group,n_skills_up_sig,n_skills_down_sig,n_no_change,top_up,top_down
+software/IT,15,7,5,"cloud (aws/azure/gcp), sap/erp, devops/docker/k8s","mobile app dev, sql"
+data/analytics,8,1,18,"python, machine learning, power bi/tableau","data analytics, communication"
+finance/accounting,5,0,22,"communication, excel/spreadsheets, tally/gst","e-commerce, java"
+marketing/sales,7,2,18,"crm/salesforce, leadership/team mgmt, remote/hybrid work","digital marketing/seo, e-commerce"
+HR/admin,2,0,25,"leadership/team mgmt, remote/hybrid work, excel/spreadsheets","communication, java"
+operations/management,11,1,15,"sap/erp, cloud (aws/azure/gcp), leadership/team mgmt","communication, e-commerce"
+education/teaching,2,0,25,"communication, remote/hybrid work, machine learning","mobile app dev, e-commerce"
